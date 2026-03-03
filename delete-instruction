@@ -1,0 +1,19 @@
+Account Deletion – Discrete Math App
+
+Users can delete their account in one of the following ways:
+
+Open the app
+Go to Profile → Settings
+Tap "Delete Account"
+
+When an account is deleted:
+- Authentication data is permanently removed
+
+- User profile data stored in Firestore is deleted
+
+- No personal data is retained
+
+If you are unable to access the app, please send a deletion request to:
+oleggludyn09@gmail.com
+
+Requests are processed within 7 days.
